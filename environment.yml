@@ -10,3 +10,4 @@ dependencies:
   - pytest
   - mafft
   - iqtree
+  - scipy
