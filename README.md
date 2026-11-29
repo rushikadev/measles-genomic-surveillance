@@ -67,6 +67,9 @@ python workflow/scripts/fetch_all_metadata.py
 python workflow/scripts/clean_metadata.py
 python workflow/scripts/make_sample.py
 python workflow/scripts/fetch_sample.py
+python workflow/scripts/clean_cdc.py   # needs the CDC CSV in data/raw/
+python workflow/scripts/join_coverage.py
+python workflow/scripts/plot_coverage.py
 python workflow/scripts/build_alignment_input.py
 mafft --auto --thread 4 data/raw/sample_with_outgroups.fasta > results/aligned_full.fasta
 iqtree -s results/aligned_full.fasta -m K3Pu+F -B 1000 -nm 2000 -T 4 \
@@ -84,7 +87,34 @@ pytest
   36-genome prototype scripts
 
 ## Roadmap
-- [ ] CDC kindergarten MMR coverage by state, compared with where lineages persist
+- [x] CDC kindergarten MMR coverage joined by state (exploratory: genome availability, not lineage persistence)
+- [ ] Lineage persistence by state from a time-scaled tree, compared with coverage
 - [ ] SEIR scenario modeling of outbreak size under different coverage levels
 - [ ] Sequence-quality filter and time-scaled tree
 - [ ] Snakemake workflow
+
+## Coverage comparison (exploratory)
+State kindergarten MMR coverage for 2025-26 (CDC SchoolVaxView, plain "MMR"
+series) was compared with how many eligible D8 genomes each state has, using
+all 970 eligible records rather than the capped 246-genome tree sample.
+
+![MMR coverage vs. eligible genomes by state](results/coverage_vs_genomes.png)
+
+- **No clear relationship:** Spearman rho = -0.23, p = 0.18 across 36 states
+  with eligible genomes. The direction (lower coverage, more genomes) is
+  weak and not distinguishable from chance with this sample.
+- **Genome counts mostly reflect sequencing effort.** A state with a large
+  outbreak and an active sequencing lab produces many genomes, so this cannot
+  separate more transmission from more sequencing.
+- **State averages hide local clusters.** Texas had a major 2025 outbreak
+  without being among the lowest-coverage states.
+- **Idaho, the lowest-coverage state (75.2%), has no usable genome.** It has one
+  record in the NCBI pull, with a blank genotype, so it was excluded. 13 states
+  in total have no eligible D8 genomes.
+- **Kansas is missing** from the 2025-26 comparison because its coverage
+  value is blank in the CDC file.
+- **The "MMR (PAC)" series in the CDC file is not used.** I could not confirm
+  what it measures. The CDC data also mixes full censuses with samples, so
+  some state estimates are less certain than others.
+- This compares genome availability, not lineage persistence. Testing
+  persistence needs the tree and a time-scaled analysis.
