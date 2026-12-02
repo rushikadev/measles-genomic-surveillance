@@ -1,0 +1,463 @@
+state,school_year,mmr_coverage,percent_surveyed,survey_type,full_census
+Alabama,2023-24,97.8,,,False
+Alaska,2023-24,90.8,,,False
+Arizona,2023-24,92.8,,,False
+Arkansas,2023-24,96.6,,,False
+California,2023-24,99.9,,,False
+Colorado,2023-24,96.0,,,False
+Connecticut,2023-24,99.5,,,False
+Delaware,2023-24,97.5,,,False
+District of Columbia,2023-24,97.9,,,False
+Florida,2023-24,95.2,,,False
+Georgia,2023-24,96.4,,,False
+Hawaii,2023-24,94.7,,,False
+Idaho,2023-24,86.5,,,False
+Illinois,2023-24,97.5,,,False
+Indiana,2023-24,97.6,,,False
+Iowa,2023-24,96.6,,,False
+Kansas,2023-24,97.0,,,False
+Kentucky,2023-24,97.7,,,False
+Louisiana,2023-24,97.2,,,False
+Maine,2023-24,99.4,,,False
+Maryland,2023-24,97.8,,,False
+Massachusetts,2023-24,98.7,,,False
+Michigan,2023-24,93.6,,,False
+Minnesota,2023-24,94.6,,,False
+Mississippi,2023-24,99.3,,,False
+Missouri,2023-24,95.3,,,False
+Nebraska,2023-24,96.7,,,False
+Nevada,2023-24,94.0,,,False
+New Hampshire,2023-24,95.9,,,False
+New Jersey,2023-24,96.1,,,False
+New Mexico,2023-24,98.4,,,False
+New York,2023-24,99.9,,,False
+NY-City of New York,2023-24,100.0,,,False
+NY-Rest of state,2023-24,99.0,,,False
+North Carolina,2023-24,97.3,,,False
+North Dakota,2023-24,93.5,,,False
+Ohio,2023-24,96.2,,,False
+Oklahoma,2023-24,94.6,,,False
+Oregon,2023-24,92.4,,,False
+Pennsylvania,2023-24,95.0,,,False
+Rhode Island,2023-24,98.5,,,False
+South Carolina,2023-24,95.6,,,False
+South Dakota,2023-24,94.3,,,False
+Tennessee,2023-24,96.4,,,False
+Texas,2023-24,96.4,,,False
+TX-City of Houston,2023-24,97.6,,,False
+Utah,2023-24,91.4,,,False
+Vermont,2023-24,96.0,,,False
+Virginia,2023-24,97.6,,,False
+Washington,2023-24,96.0,,,False
+West Virginia,2023-24,99.9,,,False
+Wisconsin,2023-24,93.2,,,False
+Wyoming,2023-24,94.6,,,False
+Alabama,2017-18,99.1,,,False
+Alabama,2018-19,99.2,,,False
+Alabama,2019-20,98.8,,,False
+Alabama,2020-21,98.7,,,False
+Alabama,2021-22,98.3,,,False
+Alabama,2022-23,98.0,,,False
+Alaska,2017-18,93.0,,,False
+Alaska,2021-22,95.7,,,False
+Alaska,2022-23,94.6,,,False
+Arizona,2017-18,95.3,,,False
+Arizona,2018-19,94.7,,,False
+Arizona,2019-20,95.3,,,False
+Arizona,2020-21,95.6,,,False
+Arizona,2021-22,94.2,,,False
+Arizona,2022-23,93.3,,,False
+Arkansas,2017-18,98.5,,,False
+Arkansas,2018-19,98.2,,,False
+Arkansas,2019-20,98.2,,,False
+Arkansas,2020-21,98.4,,,False
+Arkansas,2021-22,97.5,,,False
+Arkansas,2022-23,97.0,,,False
+California,2017-18,99.3,,,False
+California,2018-19,99.4,,,False
+California,2019-20,99.2,,,False
+California,2020-21,99.5,,,False
+California,2021-22,99.7,,,False
+California,2022-23,99.8,,,False
+Colorado,2017-18,95.7,,,False
+Colorado,2018-19,95.5,,,False
+Colorado,2019-20,95.5,,,False
+Colorado,2020-21,96.6,,,False
+Colorado,2021-22,97.0,,,False
+Colorado,2022-23,95.9,,,False
+Connecticut,2017-18,97.7,,,False
+Connecticut,2018-19,97.3,,,False
+Connecticut,2019-20,97.5,,,False
+Connecticut,2020-21,97.4,,,False
+Connecticut,2021-22,97.7,,,False
+Connecticut,2022-23,99.2,,,False
+Delaware,2017-18,98.6,,,False
+Delaware,2018-19,98.8,,,False
+Delaware,2020-21,97.6,,,False
+Delaware,2021-22,98.8,,,False
+Delaware,2022-23,98.1,,,False
+District of Columbia,2020-21,99.7,,,False
+District of Columbia,2021-22,99.5,,,False
+District of Columbia,2022-23,99.2,,,False
+Florida,2017-18,97.1,,,False
+Florida,2018-19,96.8,,,False
+Florida,2019-20,96.6,,,False
+Florida,2020-21,96.9,,,False
+Florida,2021-22,96.1,,,False
+Florida,2022-23,95.5,,,False
+Georgia,2017-18,97.3,,,False
+Georgia,2018-19,97.5,,,False
+Georgia,2019-20,97.0,,,False
+Georgia,2020-21,97.1,,,False
+Georgia,2021-22,95.3,,,False
+Georgia,2022-23,96.2,,,False
+Hawaii,2017-18,96.9,,,False
+Hawaii,2018-19,95.6,,,False
+Hawaii,2019-20,93.9,,,False
+Hawaii,2020-21,96.3,,,False
+Hawaii,2021-22,96.6,,,False
+Hawaii,2022-23,93.6,,,False
+Idaho,2017-18,93.9,,,False
+Idaho,2018-19,93.6,,,False
+Idaho,2019-20,93.4,,,False
+Idaho,2020-21,93.6,,,False
+Idaho,2021-22,90.9,,,False
+Idaho,2022-23,88.9,,,False
+Illinois,2017-18,98.7,,,False
+Illinois,2018-19,98.5,,,False
+Illinois,2019-20,99.3,,,False
+Illinois,2021-22,98.3,,,False
+Illinois,2022-23,97.9,,,False
+Indiana,2017-18,99.1,,,False
+Indiana,2018-19,98.7,,,False
+Indiana,2019-20,97.8,,,False
+Indiana,2020-21,98.1,,,False
+Indiana,2021-22,97.6,,,False
+Indiana,2022-23,97.2,,,False
+Iowa,2017-18,98.0,,,False
+Iowa,2018-19,97.6,,,False
+Iowa,2019-20,97.5,,,False
+Iowa,2020-21,97.8,,,False
+Iowa,2021-22,97.6,,,False
+Iowa,2022-23,97.0,,,False
+Kansas,2017-18,98.3,,,False
+Kansas,2018-19,97.9,,,False
+Kansas,2019-20,97.9,,,False
+Kansas,2020-21,98.0,,,False
+Kansas,2021-22,97.7,,,False
+Kansas,2022-23,97.1,,,False
+Kentucky,2017-18,98.6,,,False
+Kentucky,2018-19,98.6,,,False
+Kentucky,2019-20,98.2,,,False
+Kentucky,2020-21,99.0,,,False
+Kentucky,2021-22,98.7,,,False
+Kentucky,2022-23,98.3,,,False
+Louisiana,2017-18,98.9,,,False
+Louisiana,2018-19,98.8,,,False
+Louisiana,2019-20,98.5,,,False
+Louisiana,2020-21,98.9,,,False
+Louisiana,2021-22,98.9,,,False
+Louisiana,2022-23,97.7,,,False
+Maine,2017-18,95.5,,,False
+Maine,2018-19,94.8,,,False
+Maine,2019-20,95.0,,,False
+Maine,2020-21,96.7,,,False
+Maine,2021-22,98.8,,,False
+Maine,2022-23,99.3,,,False
+Maryland,2017-18,98.5,,,False
+Maryland,2018-19,98.5,,,False
+Maryland,2019-20,98.6,,,False
+Maryland,2020-21,99.1,,,False
+Maryland,2021-22,98.5,,,False
+Maryland,2022-23,98.1,,,False
+Massachusetts,2017-18,98.9,,,False
+Massachusetts,2018-19,98.8,,,False
+Massachusetts,2019-20,98.8,,,False
+Massachusetts,2020-21,99.2,,,False
+Massachusetts,2021-22,99.1,,,False
+Massachusetts,2022-23,98.7,,,False
+Michigan,2017-18,96.3,,,False
+Michigan,2018-19,95.9,,,False
+Michigan,2019-20,96.0,,,False
+Michigan,2020-21,97.2,,,False
+Michigan,2021-22,95.8,,,False
+Michigan,2022-23,94.8,,,False
+Minnesota,2017-18,96.6,,,False
+Minnesota,2018-19,96.4,,,False
+Minnesota,2019-20,96.3,,,False
+Minnesota,2020-21,97.7,,,False
+Minnesota,2021-22,96.3,,,False
+Minnesota,2022-23,95.5,,,False
+Mississippi,2017-18,99.9,,,False
+Mississippi,2018-19,99.9,,,False
+Mississippi,2019-20,99.8,,,False
+Mississippi,2020-21,99.9,,,False
+Mississippi,2021-22,99.9,,,False
+Mississippi,2022-23,99.8,,,False
+Missouri,2017-18,97.8,,,False
+Missouri,2018-19,97.3,,,False
+Missouri,2019-20,97.3,,,False
+Missouri,2020-21,97.8,,,False
+Missouri,2021-22,97.0,,,False
+Missouri,2022-23,96.2,,,False
+Montana,2017-18,95.7,,,False
+Montana,2018-19,95.5,,,False
+Montana,2019-20,95.7,,,False
+Montana,2020-21,96.5,,,False
+Nebraska,2017-18,98.3,,,False
+Nebraska,2018-19,98.2,,,False
+Nebraska,2019-20,98.1,,,False
+Nebraska,2020-21,98.6,,,False
+Nebraska,2021-22,97.6,,,False
+Nebraska,2022-23,97.8,,,False
+Nevada,2017-18,96.8,,,False
+Nevada,2018-19,96.7,,,False
+Nevada,2019-20,96.3,,,False
+Nevada,2020-21,96.9,,,False
+Nevada,2021-22,95.7,,,False
+Nevada,2022-23,94.9,,,False
+New Hampshire,2017-18,97.1,,,False
+New Hampshire,2018-19,96.7,,,False
+New Hampshire,2019-20,96.9,,,False
+New Hampshire,2020-21,97.2,,,False
+New Hampshire,2021-22,96.6,,,False
+New Hampshire,2022-23,96.6,,,False
+New Jersey,2017-18,97.8,,,False
+New Jersey,2018-19,97.5,,,False
+New Jersey,2019-20,97.4,,,False
+New Jersey,2020-21,97.8,,,False
+New Jersey,2021-22,97.4,,,False
+New Jersey,2022-23,96.8,,,False
+New Mexico,2017-18,98.3,,,False
+New Mexico,2018-19,98.5,,,False
+New Mexico,2019-20,98.5,,,False
+New Mexico,2020-21,99.1,,,False
+New Mexico,2021-22,98.6,,,False
+New Mexico,2022-23,98.5,,,False
+New York,2017-18,98.9,,,False
+New York,2018-19,97.7,,,False
+New York,2019-20,99.9,,,False
+New York,2020-21,99.9,,,False
+New York,2021-22,99.9,,,False
+New York,2022-23,99.9,,,False
+NY-City of New York,2017-18,97.8,,,False
+NY-City of New York,2018-19,98.8,,,False
+NY-City of New York,2019-20,99.9,,,False
+NY-City of New York,2020-21,100.0,,,False
+NY-City of New York,2021-22,100.0,,,False
+NY-City of New York,2022-23,99.9,,,False
+North Carolina,2017-18,99.2,,,False
+North Carolina,2018-19,99.4,,,False
+North Carolina,2019-20,98.3,,,False
+North Carolina,2020-21,98.9,,,False
+North Carolina,2021-22,99.7,,,False
+North Carolina,2022-23,97.7,,,False
+North Dakota,2017-18,97.0,,,False
+North Dakota,2018-19,96.3,,,False
+North Dakota,2019-20,96.6,,,False
+North Dakota,2020-21,96.8,,,False
+North Dakota,2021-22,95.3,,,False
+North Dakota,2022-23,94.9,,,False
+Ohio,2017-18,97.9,,,False
+Ohio,2018-19,97.6,,,False
+Ohio,2019-20,97.6,,,False
+Ohio,2020-21,98.1,,,False
+Ohio,2021-22,97.3,,,False
+Ohio,2022-23,96.2,,,False
+Oklahoma,2017-18,98.2,,,False
+Oklahoma,2018-19,97.6,,,False
+Oklahoma,2019-20,97.5,,,False
+Oklahoma,2020-21,97.9,,,False
+Oklahoma,2021-22,96.8,,,False
+Oklahoma,2022-23,95.6,,,False
+Oregon,2017-18,93.7,,,False
+Oregon,2018-19,93.9,,,False
+Oregon,2019-20,94.3,,,False
+Oregon,2020-21,96.7,,,False
+Oregon,2021-22,94.3,,,False
+Oregon,2022-23,93.1,,,False
+Pennsylvania,2017-18,97.2,,,False
+Pennsylvania,2018-19,97.1,,,False
+Pennsylvania,2019-20,97.0,,,False
+Pennsylvania,2020-21,97.3,,,False
+Pennsylvania,2021-22,96.7,,,False
+Pennsylvania,2022-23,96.2,,,False
+Rhode Island,2017-18,99.1,,,False
+Rhode Island,2018-19,99.0,,,False
+Rhode Island,2019-20,98.9,,,False
+Rhode Island,2020-21,99.2,,,False
+Rhode Island,2021-22,99.0,,,False
+Rhode Island,2022-23,98.6,,,False
+South Carolina,2017-18,98.0,,,False
+South Carolina,2018-19,97.4,,,False
+South Carolina,2019-20,97.4,,,False
+South Carolina,2020-21,97.6,,,False
+South Carolina,2021-22,97.3,,,False
+South Carolina,2022-23,95.9,,,False
+South Dakota,2017-18,97.8,,,False
+South Dakota,2018-19,97.4,,,False
+South Dakota,2019-20,97.3,,,False
+South Dakota,2020-21,96.6,,,False
+South Dakota,2021-22,96.5,,,False
+South Dakota,2022-23,95.9,,,False
+Tennessee,2017-18,98.5,,,False
+Tennessee,2018-19,98.1,,,False
+Tennessee,2019-20,98.0,,,False
+Tennessee,2020-21,98.1,,,False
+Tennessee,2021-22,97.6,,,False
+Tennessee,2022-23,96.8,,,False
+Texas,2017-18,98.3,,,False
+Texas,2018-19,97.9,,,False
+Texas,2019-20,97.8,,,False
+Texas,2020-21,98.1,,,False
+Texas,2021-22,97.4,,,False
+Texas,2022-23,96.8,,,False
+TX-City of Houston,2017-18,98.8,,,False
+TX-City of Houston,2018-19,98.5,,,False
+TX-City of Houston,2019-20,98.7,,,False
+TX-City of Houston,2020-21,98.9,,,False
+TX-City of Houston,2021-22,98.6,,,False
+TX-City of Houston,2022-23,98.2,,,False
+Utah,2017-18,95.0,,,False
+Utah,2018-19,94.8,,,False
+Utah,2019-20,95.1,,,False
+Utah,2020-21,95.4,,,False
+Utah,2021-22,93.2,,,False
+Utah,2022-23,92.4,,,False
+Vermont,2017-18,97.0,,,False
+Vermont,2018-19,96.1,,,False
+Vermont,2019-20,96.9,,,False
+Vermont,2020-21,98.1,,,False
+Vermont,2021-22,97.3,,,False
+Vermont,2022-23,96.9,,,False
+Virginia,2017-18,98.5,,,False
+Virginia,2018-19,98.3,,,False
+Virginia,2019-20,98.3,,,False
+Virginia,2020-21,98.5,,,False
+Virginia,2021-22,98.2,,,False
+Virginia,2022-23,97.8,,,False
+Washington,2017-18,95.3,,,False
+Washington,2018-19,95.0,,,False
+Washington,2019-20,97.1,,,False
+Washington,2020-21,98.2,,,False
+Washington,2021-22,97.2,,,False
+Washington,2022-23,96.8,,,False
+West Virginia,2017-18,99.8,,,False
+West Virginia,2018-19,99.2,,,False
+West Virginia,2019-20,99.9,,,False
+West Virginia,2021-22,99.9,,,False
+West Virginia,2022-23,99.9,,,False
+Wisconsin,2017-18,95.3,,,False
+Wisconsin,2018-19,95.3,,,False
+Wisconsin,2019-20,94.3,,,False
+Wisconsin,2020-21,94.8,,,False
+Wisconsin,2021-22,95.1,,,False
+Wisconsin,2022-23,94.2,,,False
+Wyoming,2018-19,97.2,,,False
+Wyoming,2019-20,97.1,,,False
+Wyoming,2020-21,97.0,,,False
+Wyoming,2021-22,96.3,,,False
+Wyoming,2022-23,95.4,,,False
+Alabama,2024-25,97.7,99.9,Census,True
+Alaska,2024-25,91.0,99.8,"Census (pub.), not conducted (prv.)",False
+Arizona,2024-25,91.7,97.4,Census,True
+Arkansas,2024-25,96.5,96.4,"Census (pub.), vol. response (prv.)",False
+California,2024-25,99.9,100.0,Census,True
+Colorado,2024-25,95.8,100.0,Census,True
+Connecticut,2024-25,99.6,100.0,Census,True
+Delaware,2024-25,97.4,14.2,"2-stage cluster sample (pub.), nonrandom 2-stage cluster sample (prv.)",False
+District of Columbia,2024-25,97.6,100.0,Census,True
+Florida,2024-25,94.9,100.0,Census,True
+Georgia,2024-25,95.2,100.0,Census,True
+Hawaii,2024-25,94.5,10.5,Stratified 2-stage cluster sample,False
+Idaho,2024-25,85.5,99.5,Census,True
+Illinois,2024-25,97.3,99.5,Census,True
+Indiana,2024-25,97.4,92.7,"Census (pub.), vol. response (prv.)",False
+Iowa,2024-25,96.1,100.0,Census,True
+Kansas,2024-25,96.4,29.2,Stratified 2-stage cluster sample,False
+Kentucky,2024-25,98.0,100.0,Census,True
+Louisiana,2024-25,96.9,100.0,Census,True
+Maine,2024-25,99.4,95.4,Census,True
+Maryland,2024-25,97.8,95.6,"Census (pub.), vol. response (prv.)",False
+Massachusetts,2024-25,98.7,100.0,Census,True
+Michigan,2024-25,93.2,100.0,Census,True
+Minnesota,2024-25,94.1,99.7,Census,True
+Mississippi,2024-25,98.8,100.0,Census,True
+Missouri,2024-25,94.8,100.0,Census,True
+Nebraska,2024-25,96.8,100.0,Census,True
+Nevada,2024-25,93.5,92.6,"Census (pub.), vol. response (prv.)",False
+New Hampshire,2024-25,95.9,100.0,Census,True
+New Jersey,2024-25,95.3,100.0,Census,True
+New Mexico,2024-25,98.0,100.0,Census,True
+New York,2024-25,99.9,85.1,Vol. response,False
+NY-City of New York,2024-25,99.9,96.9,"Census (pub.), vol. response (prv.)",False
+North Carolina,2024-25,96.9,91.0,"Census (pub.), vol. response (prv.)",False
+North Dakota,2024-25,93.0,98.8,Census,True
+Ohio,2024-25,95.8,93.2,"Census (pub.), vol. response (prv.)",False
+Oklahoma,2024-25,94.6,86.7,Vol. response,False
+Oregon,2024-25,91.6,100.0,Census,True
+Pennsylvania,2024-25,94.0,95.3,"Census (pub.), vol. response (prv.)",False
+Rhode Island,2024-25,98.2,96.7,Census,True
+South Carolina,2024-25,95.4,34.3,Stratified 1-stage cluster sample,False
+South Dakota,2024-25,93.2,99.3,Census,True
+Tennessee,2024-25,96.2,96.7,Census,True
+Texas,2024-25,96.0,97.3,"Census (pub.), vol. response (prv.)",False
+TX-City of Houston,2024-25,97.9,98.8,"Census (pub.), vol. response (prv.)",False
+Utah,2024-25,90.4,100.0,Census,True
+Vermont,2024-25,96.6,100.0,Census,True
+Virginia,2024-25,97.3,1.7,Stratified 2-stage cluster sample,False
+Washington,2024-25,96.0,97.9,Census,True
+Wisconsin,2024-25,93.0,95.7,"Census (pub.), vol. response (prv.)",False
+Wyoming,2024-25,94.5,100.0,Census,True
+Alabama,2025-26,97.0,100.0,Census,True
+Alaska,2025-26,91.8,60.9,"Vol. response (public), not conducted (private)",False
+Arizona,2025-26,90.4,92.5,"Census (pub.), vol. response (prv.)",False
+Arkansas,2025-26,95.6,96.7,"Census (pub.), vol. response (prv.)",False
+California,2025-26,99.9,100.0,Census,True
+Colorado,2025-26,95.5,100.0,Census,True
+Connecticut,2025-26,99.5,100.0,Census,True
+Delaware,2025-26,97.8,12.9,"2-stage cluster sample (pub.), nonrandom 2-stage cluster sample (prv.)",False
+District of Columbia,2025-26,97.0,100.0,Census,True
+Florida,2025-26,94.1,100.0,Census,True
+Georgia,2025-26,94.9,100.0,Census,True
+Hawaii,2025-26,94.0,11.7,Stratified 2-stage cluster sample,False
+Idaho,2025-26,83.4,100.0,Census,True
+Illinois,2025-26,96.7,99.8,Census,True
+Indiana,2025-26,96.2,87.1,Vol. response,False
+Iowa,2025-26,95.1,100.0,Census,True
+Kansas,2025-26,,,Stratified 2-stage cluster sample,False
+Kentucky,2025-26,97.5,100.0,Census,True
+Louisiana,2025-26,96.0,100.0,Census,True
+Maine,2025-26,99.5,94.4,Census,True
+Maryland,2025-26,97.5,97.8,"Census (pub.), vol. response (prv.)",False
+Massachusetts,2025-26,98.4,100.0,Census,True
+Michigan,2025-26,93.1,100.0,Census,True
+Minnesota,2025-26,93.1,99.9,Census,True
+Mississippi,2025-26,98.0,100.0,Census,True
+Missouri,2025-26,93.7,100.0,Census,True
+Nebraska,2025-26,95.9,100.0,Census,True
+Nevada,2025-26,92.1,93.6,"Census (pub.), vol. response (prv.)",False
+New Hampshire,2025-26,94.6,100.0,Census,True
+New Jersey,2025-26,94.3,92.3,Census,True
+New Mexico,2025-26,97.8,100.0,Census,True
+New York,2025-26,99.9,95.8,"Census (pub.), vol. response (prv.)",False
+NY-City of New York,2025-26,100.0,98.1,Census,True
+North Carolina,2025-26,96.2,90.1,"Census (pub.), vol. response (prv.)",False
+North Dakota,2025-26,92.5,98.6,Census,True
+Ohio,2025-26,94.9,95.9,"Census (pub.), vol. response (prv.)",False
+Oklahoma,2025-26,93.0,90.7,"Census (pub.), vol. response (prv.)",False
+Oregon,2025-26,90.6,100.0,Census,True
+Pennsylvania,2025-26,94.0,95.7,"Census (pub.), vol. response (prv.)",False
+Rhode Island,2025-26,98.1,97.1,Census,True
+South Carolina,2025-26,94.3,26.2,Stratified 1-stage cluster sample,False
+South Dakota,2025-26,93.1,100.0,Census,True
+Tennessee,2025-26,95.2,97.4,Census,True
+Texas,2025-26,95.2,98.3,"Census (pub.), vol. response (prv.)",False
+TX-City of Houston,2025-26,97.3,94.6,"Census (pub.), vol. response (prv.)",False
+Utah,2025-26,88.1,100.0,Census,True
+Vermont,2025-26,96.8,100.0,Census,True
+Virginia,2025-26,97.0,95.7,Census,True
+Washington,2025-26,95.5,99.1,Census,True
+West Virginia,2025-26,99.9,93.3,Census,True
+Wisconsin,2025-26,92.3,96.6,"Census (pub.), vol. response (prv.)",False
+Wyoming,2025-26,93.1,100.0,Census,True

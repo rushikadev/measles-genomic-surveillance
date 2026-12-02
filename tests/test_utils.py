@@ -97,3 +97,19 @@ def test_committed_cdc_data_matches_published_headlines():
     assert cur["Idaho"] == 75.2
     assert cur["West Virginia"] == 98.9
     assert cur["Utah"] == 87.2
+
+
+def test_cdc_series_argument_selects_pac():
+    from measles_utils import clean_cdc_mmr
+    raw = pd.DataFrame({
+        "Vaccine/Exemption": ["MMR", "MMR (PAC)"],
+        "Dose": [None, "MMR (PAC)"],
+        "Geography Type": ["States", "States"],
+        "Geography": ["Idaho", "Idaho"],
+        "School Year": ["2025-26", "2025-26"],
+        "Estimate (%)": ["75.2", "83.4"],
+        "Percent Surveyed": [100.0, 100.0],
+        "Survey Type": ["Census", "Census"],
+    })
+    assert clean_cdc_mmr(raw)["mmr_coverage"].tolist() == [75.2]
+    assert clean_cdc_mmr(raw, series="MMR (PAC)")["mmr_coverage"].tolist() == [83.4]

@@ -1,0 +1,9 @@
+school_year,series,outcome,n_states,rho,p
+2024-25,MMR,n_genomes,37,-0.15,0.392
+2024-25,MMR,n_quarters,37,-0.24,0.155
+2024-25,MMR (PAC),n_genomes,37,-0.17,0.303
+2024-25,MMR (PAC),n_quarters,37,-0.19,0.263
+2025-26,MMR,n_genomes,36,-0.23,0.178
+2025-26,MMR,n_quarters,36,-0.26,0.132
+2025-26,MMR (PAC),n_genomes,36,-0.21,0.22
+2025-26,MMR (PAC),n_quarters,36,-0.19,0.27

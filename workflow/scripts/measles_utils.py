@@ -53,13 +53,13 @@ def balanced_sample(pool, cap=5, seed=42):
     )
 
 
-def clean_cdc_mmr(df):
+def clean_cdc_mmr(df, series="MMR"):
     """State-level MMR coverage from the CDC SchoolVaxView kindergarten export.
 
     Keeps the plain 'MMR' series (the headline figure), drops national rows, and
     turns non-numeric codes (NReq, NR, ...) into missing values.
     """
-    out = df[(df["Vaccine/Exemption"] == "MMR") & (df["Geography Type"] == "States")].copy()
+    out = df[(df["Vaccine/Exemption"] == series) & (df["Geography Type"] == "States")].copy()
     out["mmr_coverage"] = pd.to_numeric(out["Estimate (%)"], errors="coerce")
     out["state"] = out["Geography"]
     out["school_year"] = out["School Year"]
