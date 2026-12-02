@@ -54,6 +54,52 @@ not case counts. Branch order does not indicate direction of transmission.*
   prototype and reused here without re-selection.
 - 2026 Q4 is a partial quarter.
 
+## Coverage comparison (exploratory)
+State kindergarten MMR coverage (CDC SchoolVaxView) was compared with how many
+eligible D8 genomes each state has, using all 970 eligible records rather than
+the capped 246-genome tree sample. Two series from the CDC file were used:
+
+- **MMR**: share of kindergartners up to date on MMR.
+- **MMR (PAC)**: potentially achievable MMR coverage, as defined by CDC: students
+  up to date on all MMR doses required for school entry, plus students not up to
+  date who have no documented vaccine exemption (CDC SchoolVaxView data notes;
+  definition confirmed by CDC staff). In 2025-26, PAC plus each state's
+  any-exemption rate summed to 100.0-101.6, so PAC is in effect 100 minus the
+  exemption rate.
+
+![MMR vs. MMR (PAC) coverage and eligible genomes by state, 2025-26](results/coverage_series_comparison.png)
+
+Spearman correlations across states with at least one eligible genome
+("quarters" = number of calendar quarters with at least one eligible genome):
+
+| School year | Series | Genomes: rho (p) | Quarters: rho (p) | States |
+|---|---|---|---|---|
+| 2024-25 | MMR | -0.15 (0.39) | -0.24 (0.16) | 37 |
+| 2024-25 | MMR (PAC) | -0.17 (0.30) | -0.19 (0.26) | 37 |
+| 2025-26 | MMR | -0.23 (0.18) | -0.26 (0.13) | 36 |
+| 2025-26 | MMR (PAC) | -0.21 (0.22) | -0.19 (0.27) | 36 |
+
+- **No clear relationship with either definition.** All eight correlations are
+  weakly negative (rho -0.15 to -0.26) and none is distinguishable from chance
+  (p 0.13 to 0.39). Using PAC, which tracks exemption rates, does not change the
+  picture. All eight are reported, and the two series are strongly related, so
+  they are not independent tests.
+- **Genome counts mostly reflect sequencing effort.** A state with a large
+  outbreak and an active sequencing lab produces many genomes, so this cannot
+  separate more transmission from more sequencing.
+- **State averages hide local clusters.** Texas had a major 2025 outbreak without
+  being among the lowest-coverage states.
+- **Idaho, the lowest-coverage state (75.2% MMR), has no usable genome.** It has
+  one record in the NCBI pull, with a blank genotype, so it was excluded. 13
+  states in total have no eligible D8 genomes.
+- **Kansas is missing** from the 2025-26 comparison because its value is blank in
+  the CDC file for both series.
+- **The CDC data mixes full censuses with samples**, and states differ in which
+  doses they require for school entry, so state estimates are not all equally
+  comparable.
+- This compares genome availability, not lineage persistence. Testing
+  persistence needs the tree and a time-scaled analysis.
+
 ## Reproduce
 ```bash
 conda env create -f environment.yml
@@ -92,32 +138,6 @@ pytest
 - [ ] SEIR scenario modeling of outbreak size under different coverage levels
 - [ ] Sequence-quality filter and time-scaled tree
 - [ ] Snakemake workflow
-
-## Coverage comparison (exploratory)
-State kindergarten MMR coverage for 2025-26 (CDC SchoolVaxView, plain "MMR"
-series) was compared with how many eligible D8 genomes each state has, using
-all 970 eligible records rather than the capped 246-genome tree sample.
-
-![MMR coverage vs. eligible genomes by state](results/coverage_vs_genomes.png)
-
-- **No clear relationship:** Spearman rho = -0.23, p = 0.18 across 36 states
-  with eligible genomes. The direction (lower coverage, more genomes) is
-  weak and not distinguishable from chance with this sample.
-- **Genome counts mostly reflect sequencing effort.** A state with a large
-  outbreak and an active sequencing lab produces many genomes, so this cannot
-  separate more transmission from more sequencing.
-- **State averages hide local clusters.** Texas had a major 2025 outbreak
-  without being among the lowest-coverage states.
-- **Idaho, the lowest-coverage state (75.2%), has no usable genome.** It has one
-  record in the NCBI pull, with a blank genotype, so it was excluded. 13 states
-  in total have no eligible D8 genomes.
-- **Kansas is missing** from the 2025-26 comparison because its coverage
-  value is blank in the CDC file.
-- **The "MMR (PAC)" series in the CDC file is not used.** I could not confirm
-  what it measures. The CDC data also mixes full censuses with samples, so
-  some state estimates are less certain than others.
-- This compares genome availability, not lineage persistence. Testing
-  persistence needs the tree and a time-scaled analysis.
 
 ## Coverage comparison (exploratory)
 State kindergarten MMR coverage for 2025-26 (CDC SchoolVaxView, plain "MMR"
