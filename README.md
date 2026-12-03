@@ -87,6 +87,12 @@ Spearman correlations across states with at least one eligible genome
 - **Genome counts mostly reflect sequencing effort.** A state with a large
   outbreak and an active sequencing lab produces many genomes, so this cannot
   separate more transmission from more sequencing.
+- **Montana is excluded from the coverage and exemption comparisons.** The CDC
+  file has no Montana kindergarten data after 2021-22 (13 eligible Montana
+  genomes are left out). Reporting indicates Montana stopped providing
+  aggregated school vaccination data to the CDC in 2021 after a change in state
+  law [ADD LINK TO THE ARTICLE]. Its coverage is unknown, so the absence may
+  not be random.
 - **State averages hide local clusters.** Texas had a major 2025 outbreak without
   being among the lowest-coverage states.
 - **Idaho, the lowest-coverage state (75.2% MMR), has no usable genome.** It has
@@ -99,6 +105,28 @@ Spearman correlations across states with at least one eligible genome
   comparable.
 - This compares genome availability, not lineage persistence. Testing
   persistence needs the tree and a time-scaled analysis.
+
+## Exemption ranking (2025-26)
+States ranked by the share of kindergartners exempt from at least one required
+vaccine (CDC SchoolVaxView). These rates are for exemption from at least one
+vaccine, not MMR specifically. 49 states and D.C. are included.
+
+![Kindergarten vaccine-exemption rate by state, 2025-26](results/exemption_ranking.png)
+
+- **Highest:** Idaho 17.5%, Utah 12.7%, Oregon 11.0%, Arizona 10.6%. Non-medical
+  exemptions account for nearly all of it (medical exemptions are 0.1-0.4% in
+  these states).
+- **24 states exceed 5%**, and the rate rose in 42 jurisdictions, 4 were
+  unchanged, and 3 fell (West Virginia has no prior-year value). These counts
+  agree with figures reported in news coverage of the CDC release.
+- **Maine, New York, California, and West Virginia** have no reported non-medical
+  rate; their any-exemption rate equals the medical rate.
+- Because PAC works out to about 100 minus the exemption rate, this ranking
+  carries the same information as the MMR (PAC) comparison above, so no
+  separate correlation test was run.
+- Idaho (rank 1) and Wyoming (rank 11) have no eligible D8 genomes, so the
+  highest-exemption states are not all represented in the sequence data.
+- Full ranking: `results/exemption_ranking_2025_26.csv`.
 
 ## Reproduce
 ```bash
@@ -121,6 +149,8 @@ mafft --auto --thread 4 data/raw/sample_with_outgroups.fasta > results/aligned_f
 iqtree -s results/aligned_full.fasta -m K3Pu+F -B 1000 -nm 2000 -T 4 \
   -o MT789821.1,MT789830.1,MT789840.1,MT789849.1 --prefix results/measles_full
 python workflow/scripts/plot_tree_full.py
+python workflow/scripts/compare_series.py
+python workflow/scripts/rank_exemptions.py
 pytest
 ```
 
@@ -134,6 +164,7 @@ pytest
 
 ## Roadmap
 - [x] CDC kindergarten MMR coverage joined by state (exploratory: genome availability, not lineage persistence)
+- [x] Exemption ranking by state (2025-26)
 - [ ] Lineage persistence by state from a time-scaled tree, compared with coverage
 - [ ] SEIR scenario modeling of outbreak size under different coverage levels
 - [ ] Sequence-quality filter and time-scaled tree

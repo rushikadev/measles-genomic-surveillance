@@ -113,3 +113,21 @@ def test_cdc_series_argument_selects_pac():
     })
     assert clean_cdc_mmr(raw)["mmr_coverage"].tolist() == [75.2]
     assert clean_cdc_mmr(raw, series="MMR (PAC)")["mmr_coverage"].tolist() == [83.4]
+
+
+def test_cdc_exemptions_pivot_by_type():
+    from measles_utils import clean_cdc_exemptions
+    raw = pd.DataFrame({
+        "Vaccine/Exemption": ["Exemption", "Exemption", "Exemption", "MMR"],
+        "Dose": ["Any Exemption", "Non-Medical Exemption", "Medical Exemption", None],
+        "Geography Type": ["States"] * 4,
+        "Geography": ["Idaho"] * 4,
+        "School Year": ["2025-26"] * 4,
+        "Estimate (%)": ["17.5", "17.0", "0.5", "75.2"],
+    })
+    out = clean_cdc_exemptions(raw)
+    assert len(out) == 1
+    assert out.loc[0, "any_exemption"] == 17.5
+    assert out.loc[0, "nonmedical_exemption"] == 17.0
+    assert out.loc[0, "medical_exemption"] == 0.5
+

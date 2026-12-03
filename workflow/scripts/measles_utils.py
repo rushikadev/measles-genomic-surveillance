@@ -69,3 +69,21 @@ def clean_cdc_mmr(df, series="MMR"):
     cols = ["state", "school_year", "mmr_coverage", "percent_surveyed",
             "survey_type", "full_census"]
     return out[cols].reset_index(drop=True)
+
+
+def clean_cdc_exemptions(df):
+    """State-level exemption rates (any, medical, non-medical) from the CDC export.
+
+    Exemption rates are for exemption from at least one required vaccine, not MMR
+    specifically. Non-numeric codes become missing values.
+    """
+    out = df[(df["Vaccine/Exemption"] == "Exemption") & (df["Geography Type"] == "States")].copy()
+    out["rate"] = pd.to_numeric(out["Estimate (%)"], errors="coerce")
+    wide = out.pivot_table(index=["Geography", "School Year"], columns="Dose",
+                           values="rate", aggfunc="first").reset_index()
+    wide = wide.rename(columns={
+        "Geography": "state", "School Year": "school_year",
+        "Any Exemption": "any_exemption", "Medical Exemption": "medical_exemption",
+        "Non-Medical Exemption": "nonmedical_exemption"})
+    wide.columns.name = None
+    return wide
