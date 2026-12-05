@@ -128,6 +128,44 @@ vaccine, not MMR specifically. 49 states and D.C. are included.
   highest-exemption states are not all represented in the sequence data.
 - Full ranking: `results/exemption_ranking_2025_26.csv`.
 
+## Persistence of genetic clusters (exploratory)
+PAHO's elimination criterion asks whether the same lineage circulated for 12
+months or more. The closest public-data analogue here: do closely related
+genomes appear 12+ months apart? The 246 sampled US genomes were grouped by
+single-linkage clustering on IQ-TREE maximum-likelihood distances (scaled to
+substitutions across the 15,906-column alignment), at four thresholds. A
+cluster's span is its first to last collection date.
+
+| Threshold (substitutions) | Clusters (2+ genomes) | Largest cluster | Clusters spanning 12+ months |
+|---|---|---|---|
+| 2 | 30 | 31 genomes, 10 states, 242 days | 0 |
+| 5 | 13 | 111 genomes, 25 states, 339 days | 0 |
+| 10 | 4 | 201 genomes, 34 states, 551 days | 1 |
+| 20 | 3 | 228 genomes, 35 states, 627 days | 1 |
+
+- **The answer depends on the threshold.** Tight definitions show no 12-month
+  chain; looser ones show one dominant lineage covering 82-93% of the sample
+  and lasting about 18-21 months, with genomes in 19-21 distinct months.
+- **Single linkage chains**: a genome joins a cluster if it is close to any one
+  member, so the large clusters are connected, not tight.
+- **At 5 substitutions the clusters differ in composition.** The largest
+  (111 genomes, Feb 2025 - Jan 2026) is led by Texas, New Mexico, and Kansas
+  (any-exemption rates 2.2-5.2%). Clusters 7 (Utah, Oregon, Arizona) and 6
+  (Arizona, Utah) consist of states in the top four for exemption rate, and
+  cluster 16 is mostly Arizona and Utah. Table:
+  `results/cluster_composition_5.csv`.
+- **No test was run.** With 12 clusters, any comparison with exemption rates
+  would be descriptive only.
+- The clusters appear one after another in time (Texas-era, then Arizona/Utah,
+  then Virginia/Maryland/Iowa), but sampling was balanced by quarter, which
+  shapes that pattern.
+
+Limits: the sample starts in January 2025, so older lineages look younger than
+they are; cluster sizes reflect the sampling caps, not outbreak size; and
+closely related genomes a year apart fit either continuous spread or separate
+importations of a related virus. PAHO's determination also used case
+investigations. A time-scaled tree is the better test and is on the roadmap.
+
 ## Reproduce
 ```bash
 conda env create -f environment.yml
@@ -151,6 +189,8 @@ iqtree -s results/aligned_full.fasta -m K3Pu+F -B 1000 -nm 2000 -T 4 \
 python workflow/scripts/plot_tree_full.py
 python workflow/scripts/compare_series.py
 python workflow/scripts/rank_exemptions.py
+python workflow/scripts/persistence_clusters.py
+python workflow/scripts/cluster_composition.py 5
 pytest
 ```
 
@@ -165,6 +205,7 @@ pytest
 ## Roadmap
 - [x] CDC kindergarten MMR coverage joined by state (exploratory: genome availability, not lineage persistence)
 - [x] Exemption ranking by state (2025-26)
+- [x] Genetic-cluster persistence, stage 1 (single linkage; exploratory)
 - [ ] Lineage persistence by state from a time-scaled tree, compared with coverage
 - [ ] SEIR scenario modeling of outbreak size under different coverage levels
 - [ ] Sequence-quality filter and time-scaled tree
