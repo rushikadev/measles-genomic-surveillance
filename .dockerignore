@@ -1,0 +1,7 @@
+.git
+.snakemake
+data/raw/*.fasta
+results/*.fasta
+results/measles_full.*
+__pycache__
+.DS_Store

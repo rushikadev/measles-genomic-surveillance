@@ -15,3 +15,10 @@ jobs:
           python-version: "3.11"
       - run: pip install pandas pytest
       - run: pytest -q
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t measles-genomics .
+      - run: docker run --rm measles-genomics
