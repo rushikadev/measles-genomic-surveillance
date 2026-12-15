@@ -170,31 +170,22 @@ investigations. A time-scaled tree is the better test and is on the roadmap.
 ```bash
 conda env create -f environment.yml
 conda activate measles-genomics
-export NCBI_EMAIL="you@example.com"
-
-# Optional: refresh metadata (NCBI grows, so results will differ from the
-# committed snapshot in data/raw/all_metadata.tsv)
-python workflow/scripts/fetch_all_metadata.py
-
-python workflow/scripts/clean_metadata.py
-python workflow/scripts/make_sample.py
-python workflow/scripts/fetch_sample.py
-python workflow/scripts/clean_cdc.py   # needs the CDC CSV in data/raw/
-python workflow/scripts/join_coverage.py
-python workflow/scripts/plot_coverage.py
-python workflow/scripts/build_alignment_input.py
-mafft --auto --thread 4 data/raw/sample_with_outgroups.fasta > results/aligned_full.fasta
-iqtree -s results/aligned_full.fasta -m K3Pu+F -B 1000 -nm 2000 -T 4 \
-  -o MT789821.1,MT789830.1,MT789840.1,MT789849.1 --prefix results/measles_full
-python workflow/scripts/plot_tree_full.py
-python workflow/scripts/compare_series.py
-python workflow/scripts/rank_exemptions.py
-python workflow/scripts/persistence_clusters.py
-python workflow/scripts/cluster_composition.py 5
-pytest
+export NCBI_EMAIL="you@example.com"   # needed by the NCBI download steps
+snakemake -c4                          # runs the whole workflow (see Snakefile)
+pytest                                 # unit tests
 ```
+- `snakemake -n -c4` previews what would run without running anything.
+- The committed outputs came from earlier step-by-step runs, so Snakemake was
+  told they are current (`snakemake --touch`). Re-running the CDC, clustering,
+  and plotting steps reproduced the committed results exactly. A clean rebuild
+  also re-downloads from NCBI, whose contents grow over time, and IQ-TREE's tree
+  search is stochastic, so a fresh run can differ slightly from the committed
+  tree (the workflow fixes the seed to reduce this), and the persistence
+  results could shift with it.
+- The CDC SchoolVaxView export is committed in `data/raw/`.
 
 ## Repository layout
+- `Snakefile` workflow definition (`snakemake -c4`)
 - `workflow/scripts/` pipeline scripts; `measles_utils.py` holds the tested logic
 - `tests/` pytest suite (run automatically by GitHub Actions)
 - `data/raw/` metadata snapshot and sample table
@@ -209,7 +200,7 @@ pytest
 - [ ] Lineage persistence by state from a time-scaled tree, compared with coverage
 - [ ] SEIR scenario modeling of outbreak size under different coverage levels
 - [ ] Sequence-quality filter and time-scaled tree
-- [ ] Snakemake workflow
+- [x] Snakemake workflow
 
 ## Coverage comparison (exploratory)
 State kindergarten MMR coverage for 2025-26 (CDC SchoolVaxView, plain "MMR"

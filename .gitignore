@@ -240,3 +240,4 @@ results/measles_full.splits.nex
 results/measles_full.log
 data/raw/measles_us_test.fasta
 .DS_Store
+.snakemake/
