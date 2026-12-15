@@ -16,6 +16,7 @@ rule all:
         "results/coverage_series_comparison.png",
         "results/exemption_ranking.png",
         "results/cluster_composition_5.csv",
+        "results/genome_quality.csv",
 
 
 # ---- metadata and sampling -------------------------------------------------
@@ -129,3 +130,11 @@ rule cluster_composition:
         exemptions="results/exemption_ranking_2025_26.csv"
     output: "results/cluster_composition_5.csv"
     shell: "python workflow/scripts/cluster_composition.py 5"
+
+
+rule quality_check:
+    input:
+        fasta="data/raw/sample_with_outgroups.fasta",
+        membership="results/persistence_membership.csv"
+    output: "results/genome_quality.csv"
+    shell: "python workflow/scripts/quality_check.py"

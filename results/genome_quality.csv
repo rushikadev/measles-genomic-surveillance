@@ -1,0 +1,247 @@
+accession,length,pct_ambiguous,state,cluster_5,cluster_10,singleton_5,high_missing
+PZ906549.1,15891,0.0,Georgia,28,11,False,False
+PZ906551.1,15756,0.01,Georgia,28,11,False,False
+PZ906588.1,15748,0.2,Georgia,28,11,False,False
+PZ906576.1,15801,0.0,Texas,12,2,False,False
+PZ906591.1,15857,0.04,Texas,12,2,False,False
+PZ988150.1,15884,0.01,Texas,12,2,False,False
+PZ226066.1,15855,0.0,New Mexico,12,2,False,False
+PZ226045.1,15840,0.25,Pennsylvania,12,2,False,False
+PZ439914.1,15864,0.0,Michigan,12,2,False,False
+PZ226058.1,15891,0.0,Texas,12,2,False,False
+PZ906533.1,15850,0.21,Pennsylvania,12,2,False,False
+PZ439896.1,15779,0.0,Kansas,12,2,False,False
+PZ439874.1,15850,0.28,New Mexico,12,2,False,False
+PZ894902.1,15855,0.0,New Mexico,12,2,False,False
+PZ225988.1,15878,0.0,Kansas,12,2,False,False
+PZ988125.1,15809,0.43,Kansas,12,2,False,False
+PZ906581.1,15893,0.0,Tennessee,12,2,False,False
+PZ906535.1,15865,0.0,Ohio,12,2,False,False
+PZ439826.1,15872,0.0,Colorado,12,2,False,False
+PZ235050.1,15894,0.0,Oklahoma,12,2,False,False
+PZ988129.1,15883,0.0,Kansas,12,2,False,False
+PZ226137.1,15884,0.03,Texas,12,2,False,False
+PZ226064.1,15879,0.0,New Mexico,12,2,False,False
+PZ226028.1,15857,0.02,New Mexico,12,2,False,False
+PZ988135.1,15891,0.0,Kansas,12,2,False,False
+PZ906509.1,15776,0.04,Ohio,12,2,False,False
+PZ225992.1,15780,0.27,Kentucky,12,2,False,False
+PZ226022.1,15878,0.0,New Mexico,12,2,False,False
+PZ439970.1,15811,0.0,Indiana,12,2,False,False
+PZ439918.1,15883,0.0,Ohio,12,2,False,False
+PZ226099.1,15883,0.01,Texas,12,2,False,False
+PZ906530.1,15879,0.0,Arkansas,14,2,True,False
+PZ225993.1,15883,0.0,Michigan,12,2,False,False
+PZ226004.1,15843,0.27,Montana,12,2,False,False
+PZ226037.1,15821,0.24,Ohio,12,2,False,False
+PZ439815.1,15807,0.01,New Mexico,12,2,False,False
+PZ226019.1,15812,0.0,Illinois,12,2,False,False
+PZ226024.1,15891,0.0,New Mexico,12,2,False,False
+PZ439847.1,15785,0.3,Montana,12,2,False,False
+PZ235049.1,15879,0.0,Missouri,12,2,False,False
+PZ235052.1,15863,0.01,Tennessee,12,2,False,False
+PZ988122.1,15891,0.0,Montana,12,2,False,False
+PZ439963.1,15782,0.0,Texas,12,2,False,False
+PZ439807.1,15777,0.0,Indiana,12,2,False,False
+PZ906505.1,15856,0.0,Indiana,12,2,False,False
+PZ226041.1,15886,0.0,Oklahoma,12,2,False,False
+PZ439797.1,15843,0.08,Virginia,12,2,False,False
+PZ226104.1,15891,0.03,Texas,12,2,False,False
+PZ988128.1,15879,0.01,Montana,12,2,False,False
+PZ439934.1,15785,0.0,Texas,12,2,False,False
+PZ226092.1,15869,0.13,Texas,12,2,False,False
+PZ439819.1,15863,0.0,Louisiana,12,2,False,False
+PZ226043.1,15883,0.01,Pennsylvania,12,2,False,False
+PZ226044.1,15878,0.0,Pennsylvania,12,2,False,False
+PV686489.1,15831,0.16,California,12,2,False,False
+QB035511.1,15869,0.0,Kansas,12,2,False,False
+PZ439920.1,15836,0.0,New Mexico,12,2,False,False
+PZ439928.1,15831,0.0,New Mexico,12,2,False,False
+QB035515.1,15894,0.0,Kansas,12,2,False,False
+PZ225998.1,15831,0.01,Michigan,12,2,False,False
+PZ439895.1,15878,0.0,Illinois,12,2,False,False
+PZ988123.1,15821,0.57,North Dakota,12,2,False,False
+PZ439891.1,15829,0.12,Kansas,12,2,False,False
+QB035507.1,15894,0.0,Kansas,12,2,False,False
+PZ226010.1,15884,0.0,Montana,12,2,False,False
+PZ988136.1,15721,1.75,Oklahoma,12,2,False,False
+PZ226000.1,15865,0.0,Minnesota,12,2,False,False
+PZ439841.1,15827,0.0,Illinois,12,2,False,False
+PZ439858.1,15815,0.0,North Dakota,12,2,False,False
+PZ226033.1,15843,0.29,North Dakota,12,2,False,False
+PZ226015.1,15839,0.14,Alaska,12,2,False,False
+PZ439912.1,15799,0.04,Oklahoma,12,2,False,False
+QB035508.1,15891,0.0,Kansas,12,2,False,False
+PZ226034.1,15834,0.27,North Dakota,12,2,False,False
+PZ225999.1,15893,0.0,Minnesota,12,2,False,False
+PZ226032.1,15871,0.01,North Dakota,12,2,False,False
+PZ439909.1,15829,0.01,Michigan,33,16,True,False
+PZ439877.1,15814,0.11,Colorado,12,2,False,False
+PZ439957.1,15876,0.0,Florida,23,6,True,False
+PZ439839.1,15857,0.01,South Dakota,12,2,False,False
+QB035509.1,15893,0.0,Kentucky,12,2,False,False
+PZ226021.1,15864,0.15,Iowa,12,2,False,False
+PZ894901.1,15850,0.0,Utah,12,2,False,False
+PX121935.1,15832,3.68,Utah,12,2,False,False
+PX121931.1,15827,0.45,Utah,12,2,False,False
+QB035514.1,15857,0.0,Kentucky,12,2,False,False
+PZ225991.1,15880,0.0,Kentucky,12,2,False,False
+PZ894906.1,15863,0.0,California,29,12,True,False
+PZ225996.1,15893,0.0,Michigan,13,2,True,False
+PZ439854.1,15811,0.0,South Dakota,12,2,False,False
+PX121934.1,15832,0.01,Utah,12,2,False,False
+PZ225997.1,15894,0.0,Michigan,12,2,False,False
+PZ988141.1,15865,0.0,Washington,12,2,False,False
+PZ439937.1,15825,0.0,Iowa,12,2,False,False
+PZ439868.1,15803,0.0,New Mexico,12,2,False,False
+QB035512.1,15893,0.0,Kentucky,19,2,True,False
+PZ439820.1,15850,0.0,South Dakota,12,2,False,False
+PZ439919.1,15779,0.11,New Mexico,12,2,False,False
+PZ439799.1,15891,0.0,Wisconsin,11,2,False,False
+PZ226020.1,15865,0.0,Iowa,12,2,False,False
+PZ226013.1,15837,0.12,New Jersey,12,2,False,False
+PZ439936.1,15815,0.0,Indiana,11,2,False,False
+PZ439954.1,15857,0.0,Vermont,30,13,True,False
+PZ225995.1,15894,0.01,Michigan,12,2,False,False
+PZ906512.1,15893,0.0,South Carolina,10,2,False,False
+PZ439894.1,15870,0.0,Colorado,12,2,False,False
+PZ439942.1,15854,0.0,New York,25,8,True,False
+PZ226026.1,15836,0.25,New Mexico,12,2,False,False
+PX308141.1,15773,4.01,Utah,16,2,False,False
+PZ439950.1,15838,0.0,Texas,12,2,False,False
+PZ439869.1,15807,0.0,Florida,8,2,False,False
+PZ439821.1,15848,0.0,Wisconsin,11,2,False,False
+PZ439865.1,15879,0.0,Texas,12,2,False,False
+PZ226040.1,15881,0.0,Ohio,8,2,False,False
+PZ439871.1,15862,0.0,California,24,7,True,False
+PZ439872.1,15850,0.0,Colorado,12,2,False,False
+PZ894900.1,15885,0.0,Colorado,12,2,False,False
+PZ439798.1,15894,0.0,Wisconsin,11,2,False,False
+PZ226038.1,15891,0.01,Ohio,8,2,False,False
+PX308143.1,15813,1.66,Utah,16,2,False,False
+PX308138.1,15749,5.31,Arizona,16,2,False,True
+PX308148.1,15832,0.0,Utah,16,2,False,False
+PZ226005.1,15836,0.13,Montana,8,2,False,False
+PX308137.1,15771,1.67,Arizona,16,2,False,False
+PZ439862.1,15866,0.0,Texas,12,2,False,False
+PX308147.1,15832,0.0,Arizona,16,2,False,False
+PZ226039.1,15893,0.04,Ohio,8,2,False,False
+PZ894908.1,15857,0.0,Arizona,16,2,False,False
+PZ439886.1,15836,0.01,Texas,12,2,False,False
+PZ439900.1,15884,0.0,Texas,12,2,False,False
+PX387653.1,15761,5.39,Arizona,16,2,False,True
+PZ226002.1,15878,0.02,Minnesota,12,2,False,False
+PZ988145.1,15865,0.0,Minnesota,12,2,False,False
+PZ906527.1,15878,0.02,Minnesota,12,2,False,False
+PX387647.1,15771,0.68,Utah,12,2,False,False
+PZ439890.1,15836,0.0,Florida,18,2,True,False
+PX932118.1,15737,1.42,South Carolina,10,2,False,False
+PZ906511.1,15849,0.0,Georgia,22,5,True,False
+PZ226001.1,15855,0.0,Minnesota,12,2,False,False
+PX387652.1,15771,0.62,Utah,16,2,False,False
+PZ439983.1,15791,1.3,Minnesota,12,2,False,False
+PZ906531.1,15883,0.0,South Carolina,10,2,False,False
+PZ906534.1,15855,0.0,South Carolina,10,2,False,False
+PZ226016.1,15877,0.01,Alaska,16,2,False,False
+PZ906508.1,15850,0.0,South Carolina,10,2,False,False
+PZ439853.1,15777,0.0,Texas,12,2,False,False
+PX606931.1,15773,2.68,Arizona,16,2,False,False
+PZ226012.1,15879,0.0,Nevada,16,2,False,False
+PX606926.1,15832,0.0,Arizona,16,2,False,False
+PZ906536.1,15894,0.0,South Carolina,10,2,False,False
+PX674018.1,15768,0.01,Arizona,16,2,False,False
+PX674029.1,15771,2.76,Utah,16,2,False,False
+PZ439981.1,15777,0.23,Florida,16,2,False,False
+PX606930.1,15832,0.0,Utah,12,2,False,False
+PX674027.1,15771,4.07,Utah,16,2,False,False
+PX674032.1,15783,0.61,Arizona,16,2,False,False
+PZ235051.1,15876,0.0,South Dakota,12,2,False,False
+PX930019.1,15771,0.01,Utah,16,2,False,False
+QB035510.1,15883,0.0,Florida,10,2,False,False
+PX711576.1,15771,0.62,Arizona,16,2,False,False
+PX770022.1,15814,1.67,Utah,16,2,False,False
+PX932078.1,15792,2.25,South Carolina,10,2,False,False
+PZ235048.1,15883,0.0,Michigan,16,2,False,False
+PZ226017.1,15894,0.0,Connecticut,15,2,True,False
+PX930079.1,15826,0.0,Utah,16,2,False,False
+PX932106.1,15771,2.42,South Carolina,10,2,False,False
+PZ226018.1,15884,0.0,Florida,10,2,False,False
+PZ023742.1,15771,1.76,South Carolina,10,2,False,False
+PZ023737.1,15771,3.06,South Carolina,10,2,False,False
+PZ830729.1,15769,2.9,Virginia,12,2,False,False
+PZ023771.1,15768,5.09,South Carolina,10,2,False,True
+PZ023773.1,15722,8.24,South Carolina,10,2,False,True
+PZ569377.1,15769,2.41,Oregon,10,2,False,False
+PZ017002.1,15880,0.0,California,31,14,True,False
+PZ017003.1,15815,0.73,California,9,2,False,False
+PZ017004.1,15892,0.0,California,9,2,False,False
+PZ439979.1,15796,0.0,Wisconsin,10,2,False,False
+PZ180038.1,15785,0.0,Delaware,10,2,False,False
+PZ569374.1,15769,1.92,Oregon,10,2,False,False
+PZ226192.1,15761,0.0,Arizona,16,2,False,False
+PZ569379.1,15734,2.24,Oregon,21,4,True,False
+PZ285124.1,15795,0.0,Arizona,16,2,False,False
+PZ285119.1,15761,0.97,Arizona,7,2,False,False
+PZ569383.1,15762,0.0,Oregon,7,2,False,False
+PZ252748.1,15777,0.61,Utah,16,2,False,False
+PZ226175.1,15722,0.0,Utah,16,2,False,False
+PZ252746.1,15814,0.11,Utah,7,2,False,False
+PZ285123.1,15761,0.76,Arizona,5,2,False,False
+PZ830745.1,15771,7.65,Virginia,32,15,True,True
+PZ285125.1,15768,0.71,Utah,7,2,False,False
+PZ285129.1,15769,0.58,Arizona,16,2,False,False
+PZ569382.1,15771,0.02,Oregon,7,2,False,False
+PZ569389.1,15742,0.0,Oregon,7,2,False,False
+PZ339718.1,15769,0.0,Utah,16,2,False,False
+PZ339711.1,15768,0.06,Arizona,16,2,False,False
+PZ569384.1,15749,1.0,Oregon,7,2,False,False
+PZ886066.1,15774,0.01,Maryland,20,3,True,False
+PZ390168.1,15771,0.0,Arizona,7,2,False,False
+PZ390130.1,15771,0.0,Utah,5,2,False,False
+PZ390161.1,15742,6.07,Utah,5,2,False,True
+PZ440302.1,15780,0.0,Arizona,7,2,False,False
+PZ390166.1,15773,0.5,Utah,7,2,False,False
+PZ830719.1,15734,5.22,Virginia,2,1,False,True
+PZ440294.1,15737,0.73,Utah,7,2,False,False
+PZ830753.1,15786,2.15,Virginia,2,1,False,False
+PZ830746.1,15769,4.35,Virginia,2,1,False,False
+PZ569376.1,15771,0.0,Oregon,7,2,False,False
+PZ830740.1,15771,2.89,Virginia,2,1,False,False
+PZ830738.1,15780,4.46,Virginia,2,1,False,False
+PZ645905.1,15880,0.0,California,27,10,True,False
+PZ706658.1,15745,0.73,Arizona,6,2,False,False
+PZ706657.1,15732,0.97,Arizona,6,2,False,False
+PZ830743.1,15774,5.11,Arizona,6,2,False,True
+PZ716802.1,15774,0.0,Utah,17,2,True,False
+PZ830739.1,15771,0.0,Arizona,2,1,False,False
+PZ830751.1,15748,2.89,Arizona,6,2,False,False
+PZ830733.1,15770,12.92,Arizona,6,2,False,True
+PZ830748.1,15742,3.7,Arizona,6,2,False,False
+PZ764142.1,15768,0.65,Utah,7,2,False,False
+PZ785545.1,15704,0.0,Washington,26,9,False,False
+PZ785546.1,15704,0.0,Washington,26,9,False,False
+PZ830754.1,15832,0.0,Utah,7,2,False,False
+PZ886064.1,15771,3.16,Maryland,2,1,False,False
+PZ886069.1,15819,0.0,Maryland,2,1,False,False
+PZ886065.1,15774,0.89,Maryland,2,1,False,False
+PZ886068.1,15777,1.67,Maryland,2,1,False,False
+PZ886084.1,15832,0.0,Utah,6,2,False,False
+PZ886067.1,15773,2.4,Maryland,2,1,False,False
+PZ886083.1,15816,0.97,Utah,7,2,False,False
+PZ885218.1,15704,0.0,Washington,26,9,False,False
+PZ886079.1,15761,5.14,Iowa,2,1,False,True
+PZ886082.1,15768,2.8,Iowa,2,1,False,False
+QB017949.1,15704,0.0,Washington,26,9,False,False
+QB113772.1,15769,0.0,Indiana,2,1,False,False
+QB048604.1,15771,0.0,Iowa,1,1,False,False
+QB048605.1,15771,0.01,Iowa,1,1,False,False
+QB048602.1,15769,0.74,Iowa,2,1,False,False
+QB178466.1,15769,1.1,Indiana,2,1,False,False
+QB178461.1,15769,6.41,Indiana,2,1,False,True
+QB136219.1,15704,0.0,Washington,26,9,False,False
+QB178465.1,15769,0.45,Indiana,2,1,False,False
+QB178464.1,15769,0.62,Indiana,3,1,True,False
+QB184526.1,15791,0.66,Pennsylvania,4,1,True,False
+QB184527.1,15792,0.49,Pennsylvania,2,1,False,False
+QB200402.1,15771,0.0,Iowa,1,1,False,False
+QB276525.1,15768,0.68,Iowa,2,1,False,False

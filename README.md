@@ -48,8 +48,14 @@ not case counts. Branch order does not indicate direction of transmission.*
 - **Full-length means at least 15,700 bp.** GenBank labels many slightly short
   genomes "partial," so the filter uses length, not the label. The cutoff is a
   judgment call.
-- **No sequence-quality filter yet.** Some genomes have several percent
-  missing data and may sit on long branches.
+- **No sequence-quality filter.** Of the 246 sampled genomes, 41 have more than 1%
+  ambiguous bases and 11 have more than 5% (maximum 12.9%); the median is 0%. The
+  11 high-missing genomes are not disproportionately isolated (1 of 11 is a
+  singleton at the 5-substitution threshold, versus 19 of the other 235), so
+  missing data does not appear to drive the clustering, but no genomes were
+  removed. One of them (PZ830745.1, Virginia, 7.7% ambiguous) is the US genome
+  closest to the 2019 California outgroup, and a divergent lineage cannot be told
+  apart from a missing-data artifact here. See `results/genome_quality.csv`.
 - **Substitution model** was chosen by ModelFinder on an earlier 36-genome
   prototype and reused here without re-selection.
 - 2026 Q4 is a partial quarter.
