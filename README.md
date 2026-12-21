@@ -9,8 +9,31 @@ measles genomes from NCBI, cleans their metadata, draws a balanced sample,
 and infers a rooted maximum-likelihood phylogeny. The longer-term goal is to
 ask whether lineages persist where vaccine coverage is lowest.
 
-**Status: work in progress.** The genomic pipeline is complete. The vaccine
-coverage comparison and transmission modeling are not started (see Roadmap).
+**Status: work in progress.** The genomic pipeline, coverage and exemption
+comparisons, and a first persistence analysis are complete. A time-scaled tree
+and transmission modeling are not started (see Roadmap).
+
+## Key findings
+- **The sampled genomes are very similar.** Across the 251-sequence alignment
+  (246 US genomes plus outgroups), about 93% of positions are identical in every
+  sequence, consistent with a single D8 lineage family spreading across the US.
+- **No clear state-level link between vaccine coverage and genome availability.**
+  Eight correlations (two coverage measures, two outcomes, two school years)
+  gave |rho| between 0.15 and 0.26, none distinguishable from chance (p 0.13-0.39,
+  36-37 states). Idaho, with the lowest coverage (75.2%), has no usable genome.
+- **Exemption rates are highest in Idaho (17.5%), Utah (12.7%), Oregon (11.0%),
+  and Arizona (10.6%)**, almost entirely non-medical; 24 states exceed 5%.
+- **Whether a lineage "persisted 12+ months" depends on how relatedness is
+  defined.** At 2 and 5 substitutions no cluster spans a year; at 10 and 20, one
+  cluster holds 82-93% of the genomes and spans 18-21 months. Some smaller
+  clusters (Utah, Arizona, Oregon) sit in high-exemption states, while the
+  largest tight cluster is led by Texas, New Mexico, and Kansas. These are
+  descriptions of 12 clusters, not tests.
+- **Missing data does not appear to drive the clustering** (11 of 246 genomes
+  have more than 5% ambiguous bases, and they are not disproportionately isolated).
+- **Main caveat:** public genome counts reflect who sequenced and uploaded, not
+  how many people were sick, and this work makes no causal claims about
+  vaccination and outbreaks.
 
 ![Tree of 251 US measles D8 genomes](results/tree_full.png)
 
